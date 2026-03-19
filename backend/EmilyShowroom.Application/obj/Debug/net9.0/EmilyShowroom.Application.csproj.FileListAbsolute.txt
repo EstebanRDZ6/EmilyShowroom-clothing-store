@@ -1,0 +1,15 @@
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\bin\Debug\net9.0\EmilyShowroom.Application.deps.json
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\bin\Debug\net9.0\EmilyShowroom.Application.dll
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\bin\Debug\net9.0\EmilyShowroom.Application.pdb
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\bin\Debug\net9.0\EmilyShowroom.Domain.dll
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\bin\Debug\net9.0\EmilyShowroom.Domain.pdb
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\EmilyShowroom.Application.csproj.AssemblyReference.cache
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\EmilyShowroom.Application.GeneratedMSBuildEditorConfig.editorconfig
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\EmilyShowroom.Application.AssemblyInfoInputs.cache
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\EmilyShowroom.Application.AssemblyInfo.cs
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\EmilyShowroom.Application.csproj.CoreCompileInputs.cache
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\EmilySho.19EA9873.Up2Date
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\EmilyShowroom.Application.dll
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\refint\EmilyShowroom.Application.dll
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\EmilyShowroom.Application.pdb
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Application\obj\Debug\net9.0\ref\EmilyShowroom.Application.dll

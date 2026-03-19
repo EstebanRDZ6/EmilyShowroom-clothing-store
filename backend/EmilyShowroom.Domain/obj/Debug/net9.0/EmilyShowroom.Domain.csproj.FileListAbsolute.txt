@@ -1,0 +1,11 @@
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\bin\Debug\net9.0\EmilyShowroom.Domain.deps.json
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\bin\Debug\net9.0\EmilyShowroom.Domain.dll
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\bin\Debug\net9.0\EmilyShowroom.Domain.pdb
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\obj\Debug\net9.0\EmilyShowroom.Domain.GeneratedMSBuildEditorConfig.editorconfig
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\obj\Debug\net9.0\EmilyShowroom.Domain.AssemblyInfoInputs.cache
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\obj\Debug\net9.0\EmilyShowroom.Domain.AssemblyInfo.cs
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\obj\Debug\net9.0\EmilyShowroom.Domain.csproj.CoreCompileInputs.cache
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\obj\Debug\net9.0\EmilyShowroom.Domain.dll
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\obj\Debug\net9.0\refint\EmilyShowroom.Domain.dll
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\obj\Debug\net9.0\EmilyShowroom.Domain.pdb
+O:\Proyectos de empresa\EmilyShowroom\backend\EmilyShowroom.Domain\obj\Debug\net9.0\ref\EmilyShowroom.Domain.dll

@@ -1,0 +1,72 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: emilyshowroom-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-EmilyShowroomDb}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+    ports:
+      - "5432:5432"
+    volumes:
+      - emilyshowroom-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-EmilyShowroomDb}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/EmilyShowroom.API/Dockerfile
+    container_name: emilyshowroom-api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__DefaultConnection: Host=postgres;Port=5432;Database=${POSTGRES_DB:-EmilyShowroomDb};Username=${POSTGRES_USER:-postgres};Password=${POSTGRES_PASSWORD:-postgres}
+      JwtSettings__Key: ${JWT_KEY:-EmilyShowroom-Compose-Secret-Replace-Immediately}
+      JwtSettings__Issuer: ${JWT_ISSUER:-EmilyShowroom.API}
+      JwtSettings__Audience: ${JWT_AUDIENCE:-EmilyShowroom.Clients}
+      JwtSettings__LifetimeMinutes: ${JWT_ACCESS_MINUTES:-30}
+      JwtSettings__RefreshTokenLifetimeDays: ${JWT_REFRESH_DAYS:-14}
+      Cors__AllowedOrigins__0: ${FRONTEND_ORIGIN:-http://localhost:8080}
+    ports:
+      - "8081:8080"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+
+  frontend:
+    build:
+      context: ./frontend/emily_showroom_flutter
+      dockerfile: Dockerfile
+      args:
+        APP_ENV: ${FRONTEND_APP_ENV:-dev}
+        API_BASE_URL: ${FRONTEND_API_BASE_URL:-/api}
+        SHOW_DEMO_CREDENTIALS: ${SHOW_DEMO_CREDENTIALS:-true}
+        DEMO_ADMIN_EMAIL: ${DEMO_ADMIN_EMAIL:-admin@emilyshowroom.com}
+        DEMO_ADMIN_PASSWORD: ${DEMO_ADMIN_PASSWORD:-Admin123!}
+        DEMO_CUSTOMER_EMAIL: ${DEMO_CUSTOMER_EMAIL:-lucia@client.com}
+        DEMO_CUSTOMER_PASSWORD: ${DEMO_CUSTOMER_PASSWORD:-Client123!}
+    container_name: emilyshowroom-web
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://127.0.0.1/ || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  emilyshowroom-postgres-data:

@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+**/.dart_tool/
+**/.idea/
+**/.vscode/
+**/build/
+frontend/emily_showroom_flutter/.packages
+frontend/emily_showroom_flutter/.flutter-plugins
+frontend/emily_showroom_flutter/.flutter-plugins-dependencies
+frontend/emily_showroom_flutter/.pub-cache
+*.user
+*.suo
+*.db
+*.log
+.git
